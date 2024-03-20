@@ -39,6 +39,24 @@ CREATE A RELATIONAL DATABASE WITH TABLES FOR STORING EMPLOYEE DETAILS AND PERFOR
 
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/36c34d47-1b6c-43ae-b5d8-25a55bd73d33)
 
+1.3  ALTER TABLE 
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/ecf09f52-3582-4803-9e43-5521e918ec24)
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/a08c3a6c-4d9c-46b6-b2cf-e478a9962358)
+
+
+1.4 TRUNCATE 
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/693d24d0-2e4a-4c3f-abcc-c47a91a663fe)
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/dee63f4f-7a1d-45c8-89b5-26636f87fad2)
+
+1.5 DROP TABLE
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/bb8efe32-c952-4537-8bc8-ba5e89e7a50f)
+ 
+
 
 
 
