@@ -13,3 +13,8 @@
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/26e1873d-9520-4b73-9e83-ffab91c8f9fd)
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/32791a78-0fe7-4f74-82fe-6b4dbaa0eb2c)
 
+4.Displaying the table 
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/6151a043-7dce-47d1-9dc9-ca96ad207f9c)
+
+
