@@ -17,11 +17,16 @@
 
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/6151a043-7dce-47d1-9dc9-ca96ad207f9c)
 
-5. Create a table called orders with the primary key and foreign key and inserting data
+5. Create a table called orders with the primary key and foreign key and insert data
 
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/c6861d03-8cf2-4f99-9af6-8b4bf1b81051)
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/500ecef7-9b58-4c95-9ac3-f63ced81270c)
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/cd62c25c-14ab-43f4-a10b-9bccec894239)
+
+6.Displaying the orders table
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/bcae3cea-328e-4ed6-9acd-cafe93c02080)
+
 
 
 
