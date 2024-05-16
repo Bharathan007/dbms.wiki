@@ -1,5 +1,9 @@
 # CREATE A RELATIONAL DATABASE FOR E-COMMERCE APPLICATIONS AND ADD PRIMARY KEY, FOREIGN KEY, CHECK CONSTRAINTS AND TRIGGERS.
 
-1.Creating and use the database
+1. Creating and using the database
 
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/4abd7eb6-e2d0-4937-baee-604aa8a629dd)
+
+2.Create a table called customer 
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/075fbd80-a701-4eae-8a0b-357ef7d67b54)
