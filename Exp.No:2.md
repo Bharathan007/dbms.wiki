@@ -23,10 +23,18 @@
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/500ecef7-9b58-4c95-9ac3-f63ced81270c)
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/cd62c25c-14ab-43f4-a10b-9bccec894239)
 
-6.Displaying the orders table
+6. Displaying the orders table
 
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/bcae3cea-328e-4ed6-9acd-cafe93c02080)
 
+7. Create a table called products with foreign key and insert data
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/dbc0bb9e-9bb1-4355-a080-a67831029764)
+![image](https://github.com/Bharathan007/dbms/assets/65498696/ea76b12e-8b03-4a0e-b45f-77affb8552fc)
+
+8. Displaying the products table
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/1cae1f89-c5d8-4f88-a151-4cbad6a9aa62)
 
 
 
