@@ -4,7 +4,7 @@
 
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/4abd7eb6-e2d0-4937-baee-604aa8a629dd)
 
-2. Create a table called customer 
+2. Create a table called customer with the primary key
 
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/075fbd80-a701-4eae-8a0b-357ef7d67b54)
 
@@ -13,8 +13,15 @@
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/26e1873d-9520-4b73-9e83-ffab91c8f9fd)
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/32791a78-0fe7-4f74-82fe-6b4dbaa0eb2c)
 
-4.Displaying the table 
+4. Displaying the table 
 
 ![image](https://github.com/Bharathan007/dbms/assets/65498696/6151a043-7dce-47d1-9dc9-ca96ad207f9c)
+
+5. Create a table called orders with the primary key and foreign key and inserting data
+
+![image](https://github.com/Bharathan007/dbms/assets/65498696/c6861d03-8cf2-4f99-9af6-8b4bf1b81051)
+![image](https://github.com/Bharathan007/dbms/assets/65498696/500ecef7-9b58-4c95-9ac3-f63ced81270c)
+![image](https://github.com/Bharathan007/dbms/assets/65498696/cd62c25c-14ab-43f4-a10b-9bccec894239)
+
 
 
